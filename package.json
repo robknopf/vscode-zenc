@@ -2,11 +2,11 @@
   "name": "zenc",
   "displayName": "Zen C",
   "description": "Language support for Zen C",
-  "version": "0.0.3",
-  "publisher": "z-libs",
+  "version": "0.0.4",
+  "publisher": "robknopf",
   "repository": {
     "type": "git",
-    "url": "https://github.com/zenc-lang/vscode-zenc"
+    "url": "https://github.com/robknopf/vscode-zenc"
   },
   "license": "MIT",
   "engines": {

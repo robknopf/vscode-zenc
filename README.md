@@ -22,7 +22,7 @@ Install via VS Code Marketplace: [Zen C](https://marketplace.visualstudio.com/it
 ### From Source
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/zenc-lang/vscode-zenc.git
+    git clone https://github.com/robknopf/vscode-zenc.git
     cd vscode-zenc
     ```
 2.  Install dependencies:
